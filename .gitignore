@@ -5,7 +5,12 @@ config*.json
 *.sqlite-wal
 logfile.txt
 user_data/*
+!user_data/strategies/
+!user_data/strategies/StarterTrendStrategy.py
 !user_data/strategy/sample_strategy.py
+!user_data/configs/
+!user_data/configs/starter_backtest.json
+!user_data/configs/starter_dryrun_ui.json
 !user_data/notebooks
 !user_data/models
 !user_data/freqaimodels
@@ -114,5 +119,7 @@ target/
 !config_examples/config_full.example.json
 !config_examples/config_kraken.example.json
 !config_examples/config_freqai.example.json
+!config_examples/config_starter_dryrun_usdt.json
+!config_examples/README.starter-dryrun.md
 
 docker-compose-*.yml

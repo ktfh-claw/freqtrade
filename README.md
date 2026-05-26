@@ -86,6 +86,13 @@ Please find the complete documentation on the [freqtrade website](https://www.fr
 
 Please refer to the [Docker Quickstart documentation](https://www.freqtrade.io/en/stable/docker_quickstart/) on how to get started quickly.
 
+## Fork-specific strategy optimization snapshot
+
+This fork contains tracked strategy/config/tooling additions for the paused `freqtrade-strategy-optimization` work.
+
+Start here if you want the preserved handoff and reproduction steps:
+- `docs/fragtrade-strategy-optimization-snapshot-2026-05-26.md`
+
 For further (native) installation methods, please refer to the [Installation documentation page](https://www.freqtrade.io/en/stable/installation/).
 
 ## Basic Usage
